@@ -1,0 +1,10 @@
+Assets/
+.Assets
+Library/
+.Library/
+Logs/
+obj/
+Packages/
+UserSettings/
+ProjectSettings/
+ProjectSettings
